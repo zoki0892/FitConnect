@@ -64,7 +64,7 @@ FitConnect/
 
 1. Clone the repository.
 
-git clone https://github.com/fitconnect-app1478/FitConnect.git
+git clone https://github.com/zoki0892/FitConnect.git
 
 2. Copy the project into the XAMPP `htdocs` folder.
 
