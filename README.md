@@ -113,3 +113,7 @@ FitConnect was developed as a group assignment for the Agile Programming module:
 | Ionut       | HE20339    |
 | Petko       | HE23692    |
 | Denislav    | HE23581    |
+
+
+
+## Project fully tested and ready for submission.
